@@ -1,0 +1,26 @@
+/* 内容脚本的CSS样式 */
+
+/* 示例样式：可以根据业务需求添加更多样式 */
+.alibaba-extension {
+  /* 自定义样式 */
+}
+
+/* 确保注入的元素不会影响页面布局 */
+.alibaba-extension-notification {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  z-index: 9999;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* 业务扩展相关样式 */
+.alibaba-extension-business {
+  /* 业务扩展样式 */
+}

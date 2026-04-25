@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>大模型配置</title>
+  <link rel="stylesheet" href="styles/options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>大模型配置</h1>
+    <form id="configForm">
+      <div class="form-group">
+        <label for="appKey">App Key:</label>
+        <input type="text" id="appKey" name="appKey" placeholder="请输入App Key">
+      </div>
+      <div class="form-group">
+        <label for="appSecret">App Secret:</label>
+        <input type="password" id="appSecret" name="appSecret" placeholder="请输入App Secret">
+      </div>
+      <div class="form-group">
+        <label for="baseUrl">Base URL:</label>
+        <input type="text" id="baseUrl" name="baseUrl" placeholder="请输入Base URL">
+      </div>
+      <div class="form-group">
+        <button type="submit" id="saveBtn">保存配置</button>
+      </div>
+    </form>
+    <div id="status" class="status"></div>
+  </div>
+  <script src="scripts/options.js"></script>
+</body>
+</html>
